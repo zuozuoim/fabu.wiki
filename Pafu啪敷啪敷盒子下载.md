@@ -2,10 +2,11 @@
 
 ### [视频盒子下载](https://www.lanzous.com/b733488)
 ### 注册邀请码：44
+### 注册邀请码：44
+### 注册邀请码：44
 
 ![](https://im.sdhs-train.com/img/1.png)
-![](https://im.sdhs-train.com/img/2.png)
-![](https://im.sdhs-train.com/img/3.png)
+
 ### 遇到打不开的情况，以上地址多试几个
 
 ### ①请务必收藏本页，防止迷路
