@@ -5,7 +5,7 @@
 ### 注册邀请码：44
 ### 注册邀请码：44
 
-### [APP直播IOS版下载](http://x.sa27c.cn/invite/?u=1299264)
+### [APP直播IOS版下载](https://github.com/zuozuoim/fabu/wiki/%E5%9B%BD%E5%86%85%E6%88%90%E4%BA%BA%E7%9B%B4%E6%92%AD%E5%B9%B3%E5%8F%B0)
 
 ### 遇到打不开的情况，以上地址多试几个
 
